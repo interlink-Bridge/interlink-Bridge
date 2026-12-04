@@ -12,7 +12,7 @@ Independent research & engineering by Alexanja Senke.
 | --- | --- | --- |
 | [Municipal Evidence Integrity](https://github.com/interlink-Bridge/municipal-evidence-integrity) | Municipal infrastructure decisions and evidence documentation | Research preview |
 | [KYBER Engineering](https://github.com/interlink-Bridge/kyber-engineering) | Selected exact calculations and independent consistency checks | Source edition RC3 |
-| [AI Baroness Guard](https://github.com/interlink-Bridge/ai-baroness-guard) | Bounded offline verification prototype | Public prototype |
+| [Interlink RationalGuard](https://github.com/interlink-Bridge/interlink-rationalguard) | Bounded offline verification prototype | Public prototype |
 | [Gröchenig – Problem 4.12](https://github.com/interlink-Bridge/groechenig-problem-4-12-gaussian-density) | Gaussian translates and variation diminution | Preprint |
 | [Gröchenig – Problem 2.4](https://github.com/interlink-Bridge/On-Groechenig-s-Problem-2.4) | Totally positive matrices and exponential localization | Preprint |
 | [Navier–Stokes – Symmetry-Locked Alignment](https://github.com/interlink-Bridge/Navier-Stokes-equations-and-isolates-a-symmetry-point) | A specific periodic family and transfer protocols | Review candidate |
