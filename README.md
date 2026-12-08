@@ -16,6 +16,7 @@ Independent research & engineering by Alexanja Senke.
 | [Gröchenig – Problem 4.12](https://github.com/interlink-Bridge/groechenig-problem-4-12-gaussian-density) | Gaussian translates and variation diminution | Preprint |
 | [Gröchenig – Problem 2.4](https://github.com/interlink-Bridge/On-Groechenig-s-Problem-2.4) | Totally positive matrices and exponential localization | Preprint |
 | [Navier–Stokes – Symmetry-Locked Alignment](https://github.com/interlink-Bridge/Navier-Stokes-equations-and-isolates-a-symmetry-point) | A specific periodic family and transfer protocols | Review candidate |
+| [The Senke Commander](https://github.com/interlink-Bridge/the-senke-commander) | DOS-inspired dual-pane file manager for Windows x64 | Source edition v1.0.0 |
 
 ## For municipalities / Für Kommunen
 
@@ -38,4 +39,4 @@ Fachlicher Austausch ist willkommen. Bitte keine vertraulichen oder personenbezo
 
 **[ORCID](https://orcid.org/0009-0005-7785-9846) · [Interlink Bridge research directory](https://interlink-bridge.github.io/)**
 
-Updated: 4 December 2026.
+Updated: 8 December 2026.
